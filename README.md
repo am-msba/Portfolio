@@ -5,7 +5,7 @@
 ---
 # 📊 Welcome to my Portfolio
 
-I’m currently a Master’s student in Business Analytics at **the University of Wisconsin–Madison** and am actively searching for a role in the analytics world. I am passionate about leveraging data to guide businesses in strategic decision-making and strongly believe in creating a collaborative team environment that follows diversity, equity, and inclusion principles. 
+I’m a recent Master’s graduate in Business Analytics at **the University of Wisconsin–Madison** and am actively searching for a role in the analytics world. I am passionate about leveraging data to guide businesses in strategic decision-making and strongly believe in creating a collaborative team environment that follows diversity, equity, and inclusion principles. 
 
 ### 🛠️ Core Competencies
 * **Languages:** Python, SQL
